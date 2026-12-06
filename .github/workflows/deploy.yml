@@ -89,7 +89,7 @@ jobs:
           done
           mv corpus-artifact/corpus.json corpus-artifact/corpus_manifest.json .
           echo "Using corpus from build-corpus run $run_id" >> "$GITHUB_STEP_SUMMARY"
-      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         if: steps.corpus.outputs.run_id != ''
         with:
           python-version: '3.12'
